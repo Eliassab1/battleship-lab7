@@ -1,0 +1,249 @@
+/* ====================================================
+   Battleship – main stylesheet
+   ==================================================== */
+
+.root {
+    -fx-background-color: #0a1628;
+    -fx-font-family: "Courier New", Courier, monospace;
+}
+
+/* ── Header bar ─────────────────────────────────── */
+.header-bar {
+    -fx-background-color: #0d1e3a;
+    -fx-padding: 10 16;
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 0 0 2 0;
+}
+
+.title-label {
+    -fx-text-fill: #88ccff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.player-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.status-label {
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 13px;
+}
+
+/* ── Board cells ─────────────────────────────────── */
+.board-cell {
+    -fx-min-width:  38px;
+    -fx-max-width:  38px;
+    -fx-min-height: 38px;
+    -fx-max-height: 38px;
+    -fx-padding: 0;
+    -fx-background-radius: 3px;
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+    -fx-cursor: default;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* My board states */
+.cell-my-empty {
+    -fx-background-color: #0d2b4a;
+    -fx-text-fill: transparent;
+}
+
+.cell-ship {
+    -fx-background-color: #607080;
+    -fx-text-fill: #b0c0d0;
+}
+
+/* Enemy board empty */
+.cell-empty {
+    -fx-background-color: #1a3f6b;
+    -fx-text-fill: transparent;
+    -fx-cursor: crosshair;
+}
+
+.cell-empty:hover {
+    -fx-background-color: #2a5a90;
+}
+
+/* Shared hit/miss/sunk */
+.cell-hit {
+    -fx-background-color: #cc3300;
+    -fx-text-fill: white;
+}
+
+.cell-miss {
+    -fx-background-color: #2a4060;
+    -fx-text-fill: #88aacc;
+}
+
+.cell-sunk {
+    -fx-background-color: #7a0000;
+    -fx-text-fill: #ffaaaa;
+}
+
+/* Placement preview */
+.cell-preview {
+    -fx-background-color: #00994455;
+    -fx-border-color: #00ff88;
+    -fx-text-fill: transparent;
+    -fx-cursor: crosshair;
+}
+
+.cell-preview-invalid {
+    -fx-background-color: #99000055;
+    -fx-border-color: #ff4444;
+    -fx-text-fill: transparent;
+    -fx-cursor: not-allowed;
+}
+
+/* ── Axis labels ─────────────────────────────────── */
+.axis-label {
+    -fx-text-fill: #4477aa;
+    -fx-font-size: 12px;
+    -fx-min-width: 38px;
+    -fx-max-width: 38px;
+    -fx-alignment: center;
+}
+
+.row-axis-label {
+    -fx-text-fill: #4477aa;
+    -fx-font-size: 12px;
+    -fx-min-width: 20px;
+    -fx-max-width: 20px;
+    -fx-min-height: 38px;
+    -fx-max-height: 38px;
+    -fx-alignment: center-right;
+    -fx-padding: 0 4 0 0;
+}
+
+.board-title {
+    -fx-text-fill: #88ccff;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 6 0;
+}
+
+/* ── Buttons ─────────────────────────────────────── */
+.new-game-btn {
+    -fx-background-color: #882200;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 7 18;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-cursor: hand;
+}
+.new-game-btn:hover {
+    -fx-background-color: #cc3300;
+}
+
+.rotate-btn {
+    -fx-background-color: #1e3a5f;
+    -fx-text-fill: #88ccff;
+    -fx-font-size: 12px;
+    -fx-padding: 6 14;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+.rotate-btn:hover {
+    -fx-background-color: #2a5580;
+}
+
+.connect-btn {
+    -fx-background-color: #0a5a2a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8 24;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+.connect-btn:hover {
+    -fx-background-color: #1a8a3a;
+}
+
+/* ── Connection screen ───────────────────────────── */
+.connect-panel {
+    -fx-background-color: #0d1e3a;
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 36 48;
+    -fx-spacing: 16;
+}
+
+.connect-title {
+    -fx-text-fill: #88ccff;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.connect-field-label {
+    -fx-text-fill: #aabbcc;
+    -fx-font-size: 13px;
+}
+
+.connect-field {
+    -fx-background-color: #0a1628;
+    -fx-text-fill: #eeeeff;
+    -fx-border-color: #1e3a5f;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-font-size: 15px;
+    -fx-padding: 8 12;
+    -fx-pref-width: 260px;
+}
+
+.connect-field:focused {
+    -fx-border-color: #4488cc;
+}
+
+.connect-status {
+    -fx-text-fill: #ffcc00;
+    -fx-font-size: 13px;
+}
+
+/* ── Footer / placement bar ──────────────────────── */
+.footer-bar {
+    -fx-background-color: #0d1e3a;
+    -fx-padding: 8 16;
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 2 0 0 0;
+    -fx-spacing: 12;
+    -fx-alignment: center-left;
+}
+
+.ship-to-place-label {
+    -fx-text-fill: #aaddff;
+    -fx-font-size: 13px;
+}
+
+/* ── Server console ──────────────────────────────── */
+.server-console {
+    -fx-background-color: #060e1a;
+    -fx-text-fill: #00ff88;
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-padding: 8;
+    -fx-border-color: #1e3a5f;
+    -fx-border-width: 1px;
+}
+
+.log-area {
+    -fx-control-inner-background: #060e1a;
+    -fx-text-fill: #00ff88;
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+}
+
+/* ── Separator ───────────────────────────────────── */
+.boards-separator {
+    -fx-padding: 0 24;
+}
